@@ -15,10 +15,10 @@ classifiers = [
 ]
 dependencies = [
     "basedpyright==1.40.2",
-    "diff-cover==11.0.4",
+    "diff-cover==11.0.5",
     "ruff==0.17.6",
     "sqlfluff==4.5.0",
-    "tree-sitter-language-pack==1.25.2",
+    "tree-sitter-language-pack==1.28.0",
     "vulture==2.16",
 ]
 
