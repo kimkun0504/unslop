@@ -14,11 +14,11 @@ classifiers = [
     "Topic :: Software Development :: Quality Assurance",
 ]
 dependencies = [
-    "basedpyright==1.40.2",
-    "diff-cover==11.0.4",
-    "ruff==0.17.6",
-    "sqlfluff==4.5.0",
-    "tree-sitter-language-pack==1.25.2",
+    "basedpyright==1.40.3",
+    "diff-cover==12.1.0",
+    "ruff==0.17.8",
+    "sqlfluff==4.6.1",
+    "tree-sitter-language-pack==2.3.0",
     "vulture==2.16",
 ]
 
